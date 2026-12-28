@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 289｜Folk Mark: keeps the photo and turns its subject into one small naive folk symbol, like a handmade stamp, an old picture-book sign or a private collector's logo — one core form, action or outline with its most identifying feature gently exaggerated, rounded slightly clumsy contours and natural pauses in the line — in dry gouache, wax crayon and coloured pencil with paper fibres, chalky pigment, light ink drop-out and risograph print imperfection, in a warm low-saturation palette of warm ivory, misty blue, plant green, soft coral, pale yellow, grey pink and natural brown from the photo, small in generous whitespace with a tiny collector's-label style word. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-289 or asks for a naive folk icon, handmade print stamp or old picture-book symbol from a photo.",
-  "short_description": "民艺记号：把照片主体收成一枚夸张了特征、带粉质颗粒的稚拙民艺小印章",
+  "short_description": "民艺小图腾·干刷水粉·杂货小吊牌：把照片主体收成一枚夸张了特征、带粉质颗粒的稚拙民艺小印章",
   "zh-CN": {
-    "name": "民艺记号",
+    "name": "民艺小图腾·干刷水粉·杂货小吊牌",
+    "old_name": "民艺记号",
+    "open": "干蜡笔蹭过粗棉纸，留下沙沙的粉粒，照片里的物件就这么缩进纸中央，变成一枚朴素的小标记。",
+    "points": [
+      {
+        "title": "三笔短线替旋钮打拍子",
+        "text": "节拍器那张画了 120 和 4/4 两颗平顶黑钮。黑钮下面垫着两片灰蓝影子。左上方添了三笔往外散的棕色短线，停住的旋钮看着就像还在哒哒走。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "两道浅带让木块轻了下来",
+        "text": "木板光影那张缩成了一个圆角方块，棕色蜡笔竖着排得密实，缝里还透着细白，再让两条浅米色的斜带横切过去。排得密的地方涂出了木头的厚实，斜带涂得淡，光也就轻了。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "先把物体缩成一个圆钝的符号，轮廓留点手工的歪扭，涂色时用干水粉配粗蜡笔，让露白的粉粒把数码感破掉。你画热咖啡杯也能这么来：杯身涂出粉粒，杯口再添几笔短线当热气就行。",
+    "trick_prompt": "将主体简化为单个圆钝的手绘民艺符号，置于暖白粗纹纸中央；干水粉与粗蜡笔质感，涂色不匀并露出细碎纸白，轮廓略带手工歪扭。",
+    "when": "拍日常小物件或局部光影的时候用：一罐饼干、一把开瓶器，或者木桌上的斜光。",
     "tagline": "把照片主体收成一枚放大了特征、像手工印出来的稚拙民艺小符号。",
     "look": "原照片保留；只留一个核心形态、一个动作或一个轮廓，把最能认出它的特征略微夸张，轮廓圆润、比例略笨，线条有自然的停顿和手工误差，像旧绘本里的符号或手工印章。用干水粉、蜡笔和彩铅，带纸张纤维、粉质颜料、轻微掉墨和 Risograph 般的旧印刷感。颜色从照片里调成暖象牙、雾蓝、植物绿、柔和珊瑚、浅黄、灰粉、自然棕这类低饱和暖色。符号小，可居中或偏心，留白大，旁边一个极短的字像收藏标签。",
     "traits": [
