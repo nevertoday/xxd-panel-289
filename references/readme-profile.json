@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 289｜Folk Mark: keeps the photo and turns its subject into one small naive folk symbol, like a handmade stamp, an old picture-book sign or a private collector's logo — one core form, action or outline with its most identifying feature gently exaggerated, rounded slightly clumsy contours and natural pauses in the line — in dry gouache, wax crayon and coloured pencil with paper fibres, chalky pigment, light ink drop-out and risograph print imperfection, in a warm low-saturation palette of warm ivory, misty blue, plant green, soft coral, pale yellow, grey pink and natural brown from the photo, small in generous whitespace with a tiny collector's-label style word. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-289 or asks for a naive folk icon, handmade print stamp or old picture-book symbol from a photo.",
+  "skill_description": "XXD Panel 289｜Small Folk Totem · Dry-Brush Gouache · Corner Shop Tag: keeps the photo and turns its subject into one small naive folk symbol, like a handmade stamp, an old picture-book sign or a private collector's logo — one core form, action or outline with its most identifying feature gently exaggerated, rounded slightly clumsy contours and natural pauses in the line — in dry gouache, wax crayon and coloured pencil with paper fibres, chalky pigment, light ink drop-out and risograph print imperfection, in a warm low-saturation palette of warm ivory, misty blue, plant green, soft coral, pale yellow, grey pink and natural brown from the photo, small in generous whitespace with a tiny collector's-label style word. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-289 or asks for a naive folk icon, handmade print stamp or old picture-book symbol from a photo.",
   "short_description": "民艺小图腾·干刷水粉·杂货小吊牌：把照片主体收成一枚夸张了特征、带粉质颗粒的稚拙民艺小印章",
   "zh-CN": {
     "name": "民艺小图腾·干刷水粉·杂货小吊牌",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Folk Mark",
+    "name": "Small Folk Totem · Dry-Brush Gouache · Corner Shop Tag",
+    "old_name": "Folk Mark",
+    "open": "Dry crayon scuffs across coarse cotton paper, leaving a sandy dusting of pigment. The object in the photo shrinks into the centre of the paper and becomes a plain little mark.",
+    "points": [
+      {
+        "title": "Three short strokes keep time for the knobs",
+        "text": "In the metronome image, two flat-topped black knobs are marked 120 and 4/4. Two grey-blue shadows sit beneath them. Three short brown strokes fan out at the upper left, making the stopped knobs look as if they're still ticking.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "Two pale bands lighten the wood block",
+        "text": "In the wood and light image, the scene is reduced to a rounded square. Brown crayon is laid down in close vertical strokes, with fine white gaps showing through, then two pale beige bands cut diagonally across it. The dense strokes give the wood a solid feel; the lighter bands make the light feel weightless.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "First, reduce the object to a single blunt, rounded symbol, and leave the outline a little wonky and handmade. Colour it with dry gouache and chunky crayon, letting the exposed flecks of paper break up the digital feel. You can do the same with a cup of hot coffee: work the powdery texture into the cup, then add a few short lines above the rim for steam.",
+    "trick_prompt": "Simplify the subject into a single blunt, rounded, hand-drawn folk-inspired symbol, centred on warm white textured paper; dry gouache and chunky crayon texture, uneven colour with tiny flecks of paper showing through, slightly wonky handmade outline.",
+    "when": "Use this for everyday objects or patches of light and shadow: a jar of biscuits, a bottle opener, or slanting light on a wooden table.",
     "tagline": "Turns the subject of your photo into one small, hand-printed naive folk symbol with its key feature enlarged.",
     "look": "Your photo stays; only one core form, action or outline is kept, with its most recognisable feature gently exaggerated, rounded contours, slightly clumsy proportions and natural pauses and wobbles in the line, like a sign from an old picture book or a hand-carved stamp. It is made in dry gouache, wax crayon and coloured pencil, with paper fibres, chalky pigment, light ink drop-out and a risograph-like old-print feel. Colours from the photo become warm, low-saturation tones: warm ivory, misty blue, plant green, soft coral, pale yellow, grey pink and natural brown. The symbol is small, centred or off-centre, in generous whitespace, with one very short word like a collector's label.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "民藝のしるし",
-    "tagline": "写真の主役を、特徴を少し誇張した、手で刷ったような素朴な民藝の小さな記号にします。",
+    "name": "小さな民芸シンボル・ガッシュのドライブラシ・雑貨の吊り札",
+    "old_name": "民藝のしるし",
+    "open": "粗いコットン紙にクレヨンをかすらせると、ざらついた粉の粒が残ります。写真の中のものが紙の中央に小さく収まり、素朴な目印に変わります。",
+    "points": [
+      {
+        "title": "3本の短い線でノブに拍子をつける",
+        "text": "メトロノームの絵には、上面に「120」と「4/4」がそれぞれ書かれた、円柱形の黒いノブが2つあります。その下には灰青色の影が2つ。左上には外へ散る茶色の短い線が3本添えられ、止まったノブまで、まだカチカチと刻んでいるように見えます。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "淡い斜め帯で木の板を軽やかに",
+        "text": "木の板に光と影が差す絵は、角の丸い四角に縮められています。茶色のクレヨンを縦に密に並べ、すき間には細い白を残し、さらに淡い生成り色の斜め帯を2本横切らせています。密な線が木の厚みを感じさせ、淡い帯が光を軽やかに見せます。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "まず物を丸みのあるシンボルひとつに簡略化し、輪郭には手描きらしいゆがみを少し残します。色はガッシュのドライブラシと太いクレヨンで塗り、細かな紙の白を見せてデジタルっぽさを崩します。熱いコーヒーのカップにも使えます。カップの側面には粉っぽい粒を残し、飲み口のまわりに短い線を数本足して湯気を表します。",
+    "trick_prompt": "主役を、丸みのある手描きの民芸シンボルひとつに簡略化し、暖かみのある白い粗い紙の中央に配置する。ガッシュのドライブラシと太いクレヨンの質感。塗りむらをつけ、細かな紙の白を見せ、輪郭を手作業らしく少しゆがませる。",
+    "when": "日常の小物や、光と影の一部を切り取った写真に使います。クッキーの瓶、栓抜き、木のテーブルに差す斜めの光などです。",
+    "tagline": "写真の主役を、特徴をひとつ大きくした、手刷り風の素朴な民芸シンボルひとつにまとめます。",
     "look": "元の写真は残し、核となる形、動作、輪郭のどれかひとつだけを残して、いちばん見分けやすい特徴を少し誇張します。輪郭は丸く、比率は少し不器用で、線には自然な間と手のぶれがあり、古い絵本の記号や手彫りのはんこのようです。乾いたガッシュ、クレヨン、色鉛筆で描き、紙の繊維、粉っぽい顔料、軽いかすれ、リソグラフのような古い刷りの風合いが残ります。色は写真から、温かなアイボリー、霧の青、植物の緑、柔らかなコーラル、淡い黄、灰がかったピンク、自然な茶など、彩度の低い暖色に整えます。記号は小さく、中央か少しずらして置かれ、余白は大きく、コレクションのラベルのような短い言葉がひとつ添えられます。",
     "traits": [
-      "素朴な民藝",
-      "手作りのはんこ",
-      "古い絵本の記号",
-      "粉っぽい粒子",
-      "温かな配色"
+      "素朴な民芸",
+      "手作りスタンプ",
+      "古い絵本のシンボル",
+      "粉っぽい粒感",
+      "温かみのある色合い"
     ],
     "good": [
       "見分けやすい特徴がひとつある主役：耳の長いうさぎ、しっぽの大きなリス、とんがり屋根の小屋",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "민예 표식",
-    "tagline": "사진 속 주인공을 특징을 살짝 키운, 손으로 찍어 낸 듯한 소박한 민예 작은 심벌로 만듭니다.",
+    "name": "민예 토템 · 과슈 드라이 브러시 · 잡화 미니 택",
+    "old_name": "민예 표식",
+    "open": "마른 크레용이 거친 코튼지 위를 스치며 사각사각한 가루 결을 남겨요. 원본 사진 속 물건은 그렇게 종이 한가운데 소박한 작은 표식으로 줄어들어요.",
+    "points": [
+      {
+        "title": "짧은 선 세 개가 노브에 박자를 더해요",
+        "text": "메트로놈 그림에는 120과 4/4가 적힌 납작한 검은 노브 두 개가 있어요. 노브 아래에는 회청색 그림자 두 조각이 깔렸어요. 왼쪽 위에 바깥으로 퍼지는 갈색 짧은 선 세 개를 더하니, 멈춘 노브도 아직 또각또각 움직이는 것처럼 보여요.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "옅은 띠 두 줄이 나무를 가볍게 보여줘요",
+        "text": "나무판의 빛과 그림자를 담은 그림은 모서리가 둥근 사각형 하나로 줄어들었어요. 갈색 크레용을 세로로 촘촘히 그어 틈마다 가는 흰 종이 결이 비치게 하고, 그 위를 옅은 미색 띠 두 줄이 비스듬히 가로질러요. 빽빽한 선은 나무의 묵직함을 만들고, 연한 띠는 빛을 가볍게 보여줘요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "물체를 먼저 둥글고 뭉툭한 기호 하나로 줄이고, 윤곽은 손으로 그린 듯 조금 삐뚤게 남겨요. 색은 과슈 드라이 브러시와 굵은 크레용으로 칠해요. 드러난 종이의 가루 결이 디지털 느낌을 깨줘요. 따뜻한 커피잔도 이렇게 그릴 수 있어요. 잔 몸통에 가루 질감을 살리고, 잔 입구에 짧은 선 몇 개를 더해 김을 표현하면 돼요.",
+    "trick_prompt": "주인공을 하나의 둥글고 뭉툭한 손그림 민예 기호로 단순화하고, 따뜻한 흰색의 거친 종이 중앙에 배치. 과슈 드라이 브러시와 굵은 크레용을 사용한 질감, 고르지 않은 채색과 잘게 드러나는 종이의 흰 결, 약간 삐뚤어진 손그림 윤곽.",
+    "when": "일상의 작은 물건이나 부분적인 빛과 그림자를 찍을 때 써요. 과자 통 하나, 병따개 하나, 나무 탁자 위 비스듬한 햇살 같은 장면에 잘 맞아요.",
+    "tagline": "사진 속 주인공을 특징을 키운 손인쇄 느낌의 소박한 민예 기호 하나로 줄여요.",
     "look": "원본 사진은 남기고, 핵심 형태나 동작, 윤곽 하나만 남겨 가장 알아보기 쉬운 특징을 살짝 과장합니다. 윤곽은 둥글고 비례는 조금 어설프며, 선에는 자연스러운 멈춤과 손떨림이 있어 옛 그림책의 기호나 손으로 판 도장 같습니다. 마른 과슈, 크레용, 색연필로 그려 종이 섬유, 분말 같은 안료, 살짝 빠진 잉크, 리소그래프 같은 옛 인쇄감이 남습니다. 색은 사진에서 따뜻한 상아색, 안개 파랑, 식물 초록, 부드러운 코랄, 연노랑, 회분홍, 자연스러운 갈색처럼 채도 낮은 따뜻한 색으로 정리합니다. 심벌은 작고 가운데나 한쪽에 놓이며 여백은 넓고, 수집품 라벨 같은 아주 짧은 단어 하나가 붙습니다.",
     "traits": [
       "소박한 민예",
-      "수제 도장",
+      "손으로 찍은 도장",
       "옛 그림책 기호",
-      "분말 같은 입자",
-      "따뜻한 색"
+      "가루 질감",
+      "따뜻한 색감"
     ],
     "good": [
       "알아보기 쉬운 특징이 하나 있는 주인공: 귀가 긴 토끼, 꼬리가 풍성한 다람쥐, 뾰족 지붕 오두막",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "علامة الفن الشعبي",
-    "tagline": "يحوّل العنصر الرئيسي في صورتك إلى رمز شعبي ساذج صغير كأنه مطبوع باليد، مع تكبير سمته الأبرز.",
+    "name": "رمز شعبي صغير · غواش بفرشاة شبه جافة · بطاقة تعليق صغيرة للسلع",
+    "old_name": "علامة الفن الشعبي",
+    "open": "مرّت الألوان الشمعية الجافة على ورق قطني خشن، فخلّفت ملمساً محبّباً يوحي بخشخشة خفيفة. وهكذا انكمش غرض في الصورة إلى وسط الورقة وصار علامة صغيرة بسيطة.",
+    "points": [
+      {
+        "title": "ثلاث شرطات قصيرة تضبط إيقاع مقبضي المترونوم",
+        "text": "في صورة المترونوم، رُسم مقبضان أسودان مسطّحا السطح، كُتب على أحدهما 120 وعلى الآخر 4/4. وتحتهما ظلّان رماديان مائلان إلى الأزرق. وفي أعلى اليسار، أضيفت ثلاث شرطات بنية قصيرة تتناثر إلى الخارج؛ فبدا المقبضان الساكنان كأنهما ما زالا ينبضان بالإيقاع.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "شريطان فاتحان يخفّفان ثقل الخشب",
+        "text": "في صورة ظلال الضوء على لوح الخشب، اختُزل المشهد إلى مربع مستدير الزوايا. رُتّبت آثار الألوان الشمعية البنية عمودياً بكثافة، مع بياض دقيق يظهر بين الشقوق، ثم مرّ شريطان مائلان بلون بيج فاتح عبر المربع. جعلت الضربات الكثيفة الخشب يبدو متيناً، وجعل اللون الباهت للشريطين الضوء يبدو أخفّ.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "اختزل الجسم أولاً إلى رمز شعبي مرسوم يدوياً، مستدير وممتلئ، واترك حدوده غير منتظمة قليلاً بلمسة يدوية. عند التلوين، استخدم غواشاً بفرشاة شبه جافة وألواناً شمعية خشنة؛ فإن بياض الورق والحبيبات الدقيقة الظاهرة يبددان الإحساس الرقمي. ويمكنك فعل ذلك مع كوب قهوة ساخنة: أظهر الحبيبات على جسم الكوب، ثم أضف بضعة خطوط قصيرة عند حافته لتبدو كأنها بخار.",
+    "trick_prompt": "اختزل العنصر الرئيسي إلى رمز شعبي واحد مستدير وممتلئ، مرسوم يدوياً، في وسط ورق خشن بلون أبيض دافئ؛ ملمس غواش بفرشاة شبه جافة وألوان شمعية خشنة، تلوين غير متساوٍ يكشف عن نقاط صغيرة من بياض الورق، وحدود غير منتظمة قليلاً بلمسة يدوية.",
+    "when": "استخدم هذا الأسلوب عند تصوير غرض يومي صغير أو ضوء وظلال موضعية: علبة بسكويت، أو فتّاحة زجاجات، أو ضوء مائل على طاولة خشبية.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى رمز شعبي فطري صغير، تُكبَّر فيه أبرز سماته ويبدو كأنه مطبوع يدوياً.",
     "look": "تبقى صورتك، ولا يبقى إلا شكل جوهري واحد أو حركة أو خط خارجي، مع مبالغة لطيفة في السمة التي يُعرف بها، وخطوط مستديرة ونِسب فيها شيء من الخرق، وتوقفات وارتعاشات طبيعية في الخط، كرمز من كتاب مصوّر قديم أو ختم محفور باليد. يُنفَّذ بالغواش الجاف وأقلام الشمع والأقلام الملوّنة، مع ألياف الورق وصبغة طباشيرية وتقطّع خفيف في الحبر وإحساس بطباعة قديمة يشبه الريزوغراف. تتحول ألوان الصورة إلى درجات دافئة قليلة التشبع: عاجي دافئ وأزرق ضبابي وأخضر نباتي ومرجاني ناعم وأصفر فاتح ووردي رمادي وبني طبيعي. الرمز صغير في الوسط أو منحرف عنه، وسط فراغ واسع، ومعه كلمة قصيرة جداً كبطاقة مقتنيات.",
     "traits": [
-      "فن شعبي ساذج",
+      "فن شعبي فطري",
       "ختم يدوي",
-      "رمز من كتاب مصوّر",
-      "حبيبات طباشيرية",
-      "ألوان دافئة"
+      "رمز من كتاب مصوّر قديم",
+      "ملمس محبّب كالبودرة",
+      "لوحة ألوان دافئة"
     ],
     "good": [
       "عناصر لها سمة واحدة واضحة جداً: أرنب طويل الأذنين، سنجاب كثيف الذيل، كوخ بسقف مدبب",

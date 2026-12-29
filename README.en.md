@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 289｜Folk Mark
+# XXD Panel 289｜Small Folk Totem · Dry-Brush Gouache · Corner Shop Tag
 
 **Turns the subject of your photo into one small, hand-printed naive folk symbol with its key feature enlarged.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Dry crayon scuffs across coarse cotton paper, leaving a sandy dusting of pigment. The object in the photo shrinks into the centre of the paper and becomes a plain little mark.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="Three short strokes keep time for the knobs"><br><strong>Three short strokes keep time for the knobs</strong><br>In the metronome image, two flat-topped black knobs are marked 120 and 4/4. Two grey-blue shadows sit beneath them. Three short brown strokes fan out at the upper left, making the stopped knobs look as if they're still ticking.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Two pale bands lighten the wood block"><br><strong>Two pale bands lighten the wood block</strong><br>In the wood and light image, the scene is reduced to a rounded square. Brown crayon is laid down in close vertical strokes, with fine white gaps showing through, then two pale beige bands cut diagonally across it. The dense strokes give the wood a solid feel; the lighter bands make the light feel weightless.</td>
+  </tr>
+</table>
+
+**Steal this trick:** First, reduce the object to a single blunt, rounded symbol, and leave the outline a little wonky and handmade. Colour it with dry gouache and chunky crayon, letting the exposed flecks of paper break up the digital feel. You can do the same with a cup of hot coffee: work the powdery texture into the cup, then add a few short lines above the rim for steam.
+
+Copy this line:
+
+> Simplify the subject into a single blunt, rounded, hand-drawn folk-inspired symbol, centred on warm white textured paper; dry gouache and chunky crayon texture, uneven colour with tiny flecks of paper showing through, slightly wonky handmade outline.
+
+**When to use it:** Use this for everyday objects or patches of light and shadow: a jar of biscuits, a bottle opener, or slanting light on a wooden table.
+
+**Formerly:** Folk Mark<br>**Keywords:** Naive folk art · Handmade stamp · Picture-book symbol · Chalky grain · Warm palette
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 289 prompt.
 
-- **What it looks like:** Your photo stays; only one core form, action or outline is kept, with its most recognisable feature gently exaggerated, rounded contours, slightly clumsy proportions and natural pauses and wobbles in the line, like a sign from an old picture book or a hand-carved stamp. It is made in dry gouache, wax crayon and coloured pencil, with paper fibres, chalky pigment, light ink drop-out and a risograph-like old-print feel. Colours from the photo become warm, low-saturation tones: warm ivory, misty blue, plant green, soft coral, pale yellow, grey pink and natural brown. The symbol is small, centred or off-centre, in generous whitespace, with one very short word like a collector's label.
-- **Keywords:** Naive folk art · Handmade stamp · Picture-book symbol · Chalky grain · Warm palette
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
